@@ -7,9 +7,9 @@ import WhatsAppSticky from "@/components/WhatsAppSticky";
 import LeadForm from "@/components/LeadForm";
 
 export const metadata: Metadata = {
-  title: "Réglementation DGR Algérie — Décret 21-253 & ANAC",
+  title: "Réglementation DGR en Algérie — Décret 21-253 Expliqué",
   description:
-    "Le Décret 21-253 impose à l'ANAC le contrôle des formations DGR en Algérie. Cadre légal complet, sources officielles, et solution CBTA certifiée IATA.",
+    "Formation DGR obligatoire en Algérie : ce que dit le Décret 21-253 (ANAC), le cadre OACI/IATA CBTA, et comment vous mettre en conformité rapidement.",
   alternates: { canonical: "/reglementation-dgr-algerie" },
   keywords: [
     "décret 21-253 marchandises dangereuses",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     "annexe 18 OACI marchandises dangereuses",
   ],
   openGraph: {
-    title: "Réglementation DGR en Algérie — Décret 21-253 & ANAC",
+    title: "Réglementation DGR en Algérie — Décret 21-253 Expliqué",
     description:
       "Le cadre légal complet, sourcé au Journal Officiel : obligation de contrôle ANAC des formations marchandises dangereuses (Décret 21-253, Art. 14).",
     url: "https://dgr.kostacademy.com/reglementation-dgr-algerie",

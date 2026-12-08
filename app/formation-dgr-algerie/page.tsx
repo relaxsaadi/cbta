@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import CountryLandingPage from "@/components/CountryLandingPage";
 
 export const metadata: Metadata = {
-  title: "Formation IATA DGR Algérie — Certification en 3 Jours à Alger",
+  title: "Formation IATA DGR Algérie — Seul Centre CBTA Certifié",
   description:
-    "Obtenez votre certificat IATA DGR en 3 jours à Alger. 1er centre CBTA agréé d'Algérie. Conforme ANAC. Catégories 7.1 à 7.10. Sessions mensuelles.",
+    "Certification IATA DGR en 3 jours à Alger, dispensée par le seul centre CBTA agréé d'Algérie. Conforme ANAC, reconnu par 300+ compagnies aériennes IATA.",
   alternates: { canonical: "/formation-dgr-algerie" },
   keywords: [
     "formation IATA DGR Algérie",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "formation DGR ANAC Algérie",
   ],
   openGraph: {
-    title: "Formation IATA DGR Algérie — Certification en 3 Jours à Alger",
+    title: "Formation IATA DGR Algérie — Seul Centre CBTA Certifié",
     description:
       "Certificat IATA DGR en 3 jours à Alger. 1er centre CBTA agréé d'Algérie. Conforme ANAC. Places limitées.",
     url: "https://dgr.kostacademy.com/formation-dgr-algerie",
